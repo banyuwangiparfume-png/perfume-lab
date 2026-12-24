@@ -1,0 +1,12 @@
+{
+  "skills": {
+    "flavor-fragrance-chemist": {
+      "commit": "8cb2c15d6b89adce6d6db16c7314d08fdc0af9d3",
+      "computedHash": "c2dc49c575d6d7c27436ad0e13bd26a91415b43f50d4e4328f46f2e9f857a570",
+      "skillPath": "skills/flavor-fragrance-chemist/SKILL.md",
+      "source": "stanfish06/skillquarium",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Flavor Fragrance Chemist"
+  short_description: "Invoke this skill explicitly when needed."
+  default_prompt: "Use $flavor-fragrance-chemist for this task."
